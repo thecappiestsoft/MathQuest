@@ -86,7 +86,7 @@ export function Footer() {
   return (
     <footer className="site-footer">
       <span>{T("MathQuest – edukacyjna gra RPG", "MathQuest – an educational RPG")}</span>
-      <span className="footer-copy">© 2026 CappySoft.pl</span>
+      <span className="footer-copy"><a href="https://cappysoft.pl" target="_blank" rel="noopener" style={{ color: 'inherit', textDecoration: 'none' }}>© 2026 CappySoft.pl</a></span>
     </footer>
   );
 }
