@@ -1,5 +1,7 @@
 # MathQuest
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [MathQuest na CappySoft.pl](https://cappysoft.pl/2026/11/08/mathquest/)
+
 Edukacyjna gra RPG w przeglądarce, w której matematyka napędza cały świat. Gracz, młody adept Akademii Matemagii, przemierza sześć krain, wykonuje misje i walczy z potworami, rozwiązując zadania. Każda poprawna odpowiedź to zaklęcie, a każdy błąd to lekcja z pełnym rozwiązaniem.
 
 - **Trzy poziomy edukacyjne**: szkoła podstawowa, liceum, technikum. Zadania są generowane losowo (64 rodzaje).
