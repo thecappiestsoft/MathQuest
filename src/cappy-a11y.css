@@ -5,4 +5,5 @@ h1:focus, h2:focus { outline: none; }
 #a11y-polite { position: fixed; left: 0; top: 0; }
 main:focus, [role=main]:focus { outline: none; }
 th { position: relative; }
+svg[tabindex]:focus-visible, canvas[tabindex]:focus-visible { outline: 3px solid #1d4ed8; outline-offset: -3px; }
 @media (max-width: 380px) { body, #root { overflow-wrap: anywhere; } }
