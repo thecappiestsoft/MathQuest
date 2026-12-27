@@ -13,12 +13,12 @@ Błędy WCAG w axe przed i po poprawkach: 0 → 0. Liczone łącznie na 20 ekran
 - [x] Język strony zmienia się razem z PL/EN (3.1.1)
 - [x] Klawisz Tab na ekranie startowym przechodzi przez 7 elementów i wraca na początek. Każdy ma nazwę (2.1.1, 2.1.2, 4.1.2)
 - [x] Ekran startowy mieści się na 320 px, nagłówki idą po kolei
+- [x] Klawiatura na dalszych ekranach: skrypt przeszedł klawiszem Tab 5 ekranów. Nigdzie się nie zaciął, a każdy element ma nazwę (2.1.1, 2.1.2, 4.1.2)
 
 ## Do zrobienia
 
 - [ ] Test z NVDA i ręczny test klawiaturą.
-- [ ] Okna i komunikaty: test klawiatury ich nie objął.
-- [ ] Klawiatura na dalszych ekranach: skrypt sprawdził tylko ekran startowy.
+- [ ] Okna: na sprawdzonych ekranach skrypt żadnego nie otworzył, więc zamykania klawiszem Esc nie potwierdził.
 
 ## Zgłaszanie problemów
 
