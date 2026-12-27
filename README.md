@@ -162,3 +162,7 @@ Cały zapis przechodzi przez interfejs `SaveRepository` w `src/game/systems/stor
 ## Dostępność
 
 Gra obsługuje klawiaturę (także wykres i sortowanie), ma duże pola klikalne, wyciszenie dźwięku, wyłączanie animacji (respektuje `prefers-reduced-motion`), tryb wysokiego kontrastu i skalowanie tekstu. Układ działa od szerokości 320 px.
+
+## Dostępność
+
+Stan dostępności (WCAG 2.2 AA) opisuje [DOSTEPNOSC.md](DOSTEPNOSC.md).
