@@ -159,6 +159,12 @@ Cały zapis przechodzi przez interfejs `SaveRepository` w `src/game/systems/stor
 
 ---
 
+## Program na Windows, macOS i Linux
+
+Gotowe wersje, które działają bez internetu i przeglądarki, są w [wydaniach](https://github.com/thecappiestsoft/MathQuest/releases/latest). Nie mają płatnego podpisu, więc przy pierwszym uruchomieniu system pokaże ostrzeżenie.
+
+Buduje je GitHub Actions z folderu [`desktop/`](desktop): podnieś wersję w `desktop/package.json`, scal zmianę i dodaj tag z tym samym numerem, np. `v1.0.1`. Paczki trafią do szkicu wydania.
+
 ## Dostępność
 
 Gra obsługuje klawiaturę (także wykres i sortowanie), ma duże pola klikalne, wyciszenie dźwięku, wyłączanie animacji (respektuje `prefers-reduced-motion`), tryb wysokiego kontrastu i skalowanie tekstu. Układ działa od szerokości 320 px.
